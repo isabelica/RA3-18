@@ -1,0 +1,25 @@
+( START )
+*{ Teste 2 — tipos reais, int e bool, combinações }*
+( 3.14 2.5 + )
+( 100.5 20.3 - )
+( 5.5 4.2 * )
+( 50.8 2.5 | )
+( 12 5 / )
+( 17 4 % )
+( 3 4 ^ )
+( 42.7 X )                        *{ X = real }*
+( X 40 >= )                       *{ bool }*
+( X 10.0 + )                      *{ real }*
+( ( X 40.0 >= ) ( X 10.0 + ) ( X 10.0 - ) IF )
+( 99 Y )                          *{ Y = int }*
+( Y 50 == )
+( Y 50 != )
+( ( Y 50 != ) ( Y 3 * ) ( Y 2 + ) IF )
+*{ RES com tipos diferentes }*
+( 2 RES )
+( 1 RES )
+*{ FOR com condição booleana }*
+( ( Y 200 < ) ( ( Y 1 + ) Y ) FOR )
+*{ Aninhamento profundo }*
+( ( ( 3 4 + ) ( 2 5 * ) + ) ( 10 2 / ) * )
+( END )

@@ -1,0 +1,32 @@
+*{ Teste 3 — erros léxicos, sintáticos e semânticos intencionais }*
+( START )
+*{ Linhas válidas }*
+( 10 5 + )
+( 3.14 2.0 * )
+( 50 M )
+( M 10 > )
+( 5 N )
+( N 3 + )
+( 2 RES )
+( ( M 10 > ) ( M 2 * ) ( M 1 + ) IF )
+*{ FOR válido }*
+( ( N 100 < ) ( ( N 1 + ) N ) FOR )
+*{ Erro semântico: FOR com condição não-booleana }*
+( 5 ( N 1 + ) FOR )
+*{ Erro semântico: variável usada antes de ser definida }*
+( Z 5 + )
+*{ Erro semântico: MEM com booleano }*
+( ( 1 2 > ) W )
+*{ Erro semântico: IF com condição não-booleana }*
+( 5 ( 1 2 + ) ( 3 4 + ) IF )
+*{ Erro semântico: / com real }*
+( 3.14 2.0 / )
+*{ Erro léxico: token inválido }*
+( 10 abc + )
+*{ Erro sintático: expressão mal formada }*
+10 5 +
+*{ divisão real }*
+( 100.0 4.0 | )      
+*{ potenciação }*
+( 2 3 ^ )            
+( END )

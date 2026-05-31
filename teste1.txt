@@ -1,0 +1,27 @@
+*{ Arquivo de teste 1 — programas válidos com todos os operadores }*
+*{ Cobre: +, -, *, /, %, |, ^, MEM, RES, IF, FOR }*
+( START )
+*{ Operações aritméticas básicas }*
+( 10 5 + )
+( 20.5 4 - )
+( 7 3 * )         *{ comentário inline }*
+( 15 3 / )
+( 22 7 % )
+( 2 8 ^ )
+( 100.0 4.0 | )
+*{ Memória e RES }*
+( 50 A )
+( 3.14 B )
+( A )
+( 1 RES )
+*{ Relacionais }*
+( A 10 > )
+( B 3.14 == )
+*{ IF e FOR }*
+( ( A 10 > ) ( A 2 * ) ( 0 A + ) IF )
+( ( B 1.0 > ) ( B 2.0 * ) ( B 0.5 | ) IF )
+( ( A 100 < ) ( ( A 1 + ) A ) FOR )
+*{ Expressões aninhadas }*
+( ( 3 4 + ) ( 2 5 * ) + )
+( ( A B + ) ( 10 2 / ) * )
+( END )
