@@ -1,0 +1,309 @@
+{
+  "linha": 17,
+  "arvore": {
+    "simbolo": "P",
+    "terminal": false,
+    "tipo": "int",
+    "filhos": [
+      {
+        "simbolo": "(",
+        "terminal": true,
+        "tipo": "",
+        "filhos": []
+      },
+      {
+        "simbolo": "CORPO",
+        "terminal": false,
+        "tipo": "int",
+        "filhos": [
+          {
+            "simbolo": "E",
+            "terminal": false,
+            "tipo": "int",
+            "filhos": [
+              {
+                "simbolo": "E_ARITIMETICO",
+                "terminal": false,
+                "tipo": "int",
+                "filhos": [
+                  {
+                    "simbolo": "P",
+                    "terminal": false,
+                    "tipo": "int",
+                    "filhos": [
+                      {
+                        "simbolo": "(",
+                        "terminal": true,
+                        "tipo": "",
+                        "filhos": []
+                      },
+                      {
+                        "simbolo": "CORPO",
+                        "terminal": false,
+                        "tipo": "int",
+                        "filhos": [
+                          {
+                            "simbolo": "E",
+                            "terminal": false,
+                            "tipo": "int",
+                            "filhos": [
+                              {
+                                "simbolo": "E_ARITIMETICO",
+                                "terminal": false,
+                                "tipo": "int",
+                                "filhos": [
+                                  {
+                                    "simbolo": "3",
+                                    "terminal": true,
+                                    "tipo": "int",
+                                    "filhos": []
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "simbolo": "CORPO'",
+                            "terminal": false,
+                            "tipo": "int",
+                            "filhos": [
+                              {
+                                "simbolo": "E",
+                                "terminal": false,
+                                "tipo": "int",
+                                "filhos": [
+                                  {
+                                    "simbolo": "E_ARITIMETICO",
+                                    "terminal": false,
+                                    "tipo": "int",
+                                    "filhos": [
+                                      {
+                                        "simbolo": "4",
+                                        "terminal": true,
+                                        "tipo": "int",
+                                        "filhos": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "simbolo": "CORPO'",
+                                "terminal": false,
+                                "tipo": "int",
+                                "filhos": [
+                                  {
+                                    "simbolo": "E",
+                                    "terminal": false,
+                                    "tipo": "int",
+                                    "filhos": [
+                                      {
+                                        "simbolo": "OP",
+                                        "terminal": false,
+                                        "tipo": "",
+                                        "filhos": [
+                                          {
+                                            "simbolo": "+",
+                                            "terminal": true,
+                                            "tipo": "",
+                                            "filhos": []
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "simbolo": "CORPO'",
+                                    "terminal": false,
+                                    "tipo": "",
+                                    "filhos": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "simbolo": ")",
+                        "terminal": true,
+                        "tipo": "",
+                        "filhos": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "simbolo": "CORPO'",
+            "terminal": false,
+            "tipo": "int",
+            "filhos": [
+              {
+                "simbolo": "E",
+                "terminal": false,
+                "tipo": "int",
+                "filhos": [
+                  {
+                    "simbolo": "E_ARITIMETICO",
+                    "terminal": false,
+                    "tipo": "int",
+                    "filhos": [
+                      {
+                        "simbolo": "P",
+                        "terminal": false,
+                        "tipo": "int",
+                        "filhos": [
+                          {
+                            "simbolo": "(",
+                            "terminal": true,
+                            "tipo": "",
+                            "filhos": []
+                          },
+                          {
+                            "simbolo": "CORPO",
+                            "terminal": false,
+                            "tipo": "int",
+                            "filhos": [
+                              {
+                                "simbolo": "E",
+                                "terminal": false,
+                                "tipo": "int",
+                                "filhos": [
+                                  {
+                                    "simbolo": "E_ARITIMETICO",
+                                    "terminal": false,
+                                    "tipo": "int",
+                                    "filhos": [
+                                      {
+                                        "simbolo": "2",
+                                        "terminal": true,
+                                        "tipo": "int",
+                                        "filhos": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "simbolo": "CORPO'",
+                                "terminal": false,
+                                "tipo": "int",
+                                "filhos": [
+                                  {
+                                    "simbolo": "E",
+                                    "terminal": false,
+                                    "tipo": "int",
+                                    "filhos": [
+                                      {
+                                        "simbolo": "E_ARITIMETICO",
+                                        "terminal": false,
+                                        "tipo": "int",
+                                        "filhos": [
+                                          {
+                                            "simbolo": "5",
+                                            "terminal": true,
+                                            "tipo": "int",
+                                            "filhos": []
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "simbolo": "CORPO'",
+                                    "terminal": false,
+                                    "tipo": "int",
+                                    "filhos": [
+                                      {
+                                        "simbolo": "E",
+                                        "terminal": false,
+                                        "tipo": "int",
+                                        "filhos": [
+                                          {
+                                            "simbolo": "OP",
+                                            "terminal": false,
+                                            "tipo": "",
+                                            "filhos": [
+                                              {
+                                                "simbolo": "*",
+                                                "terminal": true,
+                                                "tipo": "",
+                                                "filhos": []
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "simbolo": "CORPO'",
+                                        "terminal": false,
+                                        "tipo": "",
+                                        "filhos": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "simbolo": ")",
+                            "terminal": true,
+                            "tipo": "",
+                            "filhos": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "simbolo": "CORPO'",
+                "terminal": false,
+                "tipo": "int",
+                "filhos": [
+                  {
+                    "simbolo": "E",
+                    "terminal": false,
+                    "tipo": "int",
+                    "filhos": [
+                      {
+                        "simbolo": "OP",
+                        "terminal": false,
+                        "tipo": "",
+                        "filhos": [
+                          {
+                            "simbolo": "+",
+                            "terminal": true,
+                            "tipo": "",
+                            "filhos": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "simbolo": "CORPO'",
+                    "terminal": false,
+                    "tipo": "",
+                    "filhos": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "simbolo": ")",
+        "terminal": true,
+        "tipo": "",
+        "filhos": []
+      }
+    ]
+  }
+}
