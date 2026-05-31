@@ -1,0 +1,55 @@
+{
+  "linha": 10,
+  "arvore": {
+    "simbolo": "P",
+    "terminal": false,
+    "tipo": "int",
+    "filhos": [
+      {
+        "simbolo": "(",
+        "terminal": true,
+        "tipo": "",
+        "filhos": []
+      },
+      {
+        "simbolo": "CORPO",
+        "terminal": false,
+        "tipo": "int",
+        "filhos": [
+          {
+            "simbolo": "E",
+            "terminal": false,
+            "tipo": "int",
+            "filhos": [
+              {
+                "simbolo": "E_ESPECIAL",
+                "terminal": false,
+                "tipo": "int",
+                "filhos": [
+                  {
+                    "simbolo": "A",
+                    "terminal": true,
+                    "tipo": "int",
+                    "filhos": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "simbolo": "CORPO'",
+            "terminal": false,
+            "tipo": "",
+            "filhos": []
+          }
+        ]
+      },
+      {
+        "simbolo": ")",
+        "terminal": true,
+        "tipo": "",
+        "filhos": []
+      }
+    ]
+  }
+}

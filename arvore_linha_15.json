@@ -1,0 +1,436 @@
+{
+  "linha": 15,
+  "arvore": {
+    "simbolo": "P",
+    "terminal": false,
+    "tipo": "real",
+    "filhos": [
+      {
+        "simbolo": "(",
+        "terminal": true,
+        "tipo": "",
+        "filhos": []
+      },
+      {
+        "simbolo": "CORPO",
+        "terminal": false,
+        "tipo": "real",
+        "filhos": [
+          {
+            "simbolo": "E",
+            "terminal": false,
+            "tipo": "real",
+            "filhos": [
+              {
+                "simbolo": "E_ARITIMETICO",
+                "terminal": false,
+                "tipo": "real",
+                "filhos": [
+                  {
+                    "simbolo": "P",
+                    "terminal": false,
+                    "tipo": "real",
+                    "filhos": [
+                      {
+                        "simbolo": "(",
+                        "terminal": true,
+                        "tipo": "",
+                        "filhos": []
+                      },
+                      {
+                        "simbolo": "CORPO",
+                        "terminal": false,
+                        "tipo": "real",
+                        "filhos": [
+                          {
+                            "simbolo": "E",
+                            "terminal": false,
+                            "tipo": "real",
+                            "filhos": [
+                              {
+                                "simbolo": "E_ESPECIAL",
+                                "terminal": false,
+                                "tipo": "real",
+                                "filhos": [
+                                  {
+                                    "simbolo": "B",
+                                    "terminal": true,
+                                    "tipo": "real",
+                                    "filhos": []
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "simbolo": "CORPO'",
+                            "terminal": false,
+                            "tipo": "real",
+                            "filhos": [
+                              {
+                                "simbolo": "E",
+                                "terminal": false,
+                                "tipo": "real",
+                                "filhos": [
+                                  {
+                                    "simbolo": "E_ARITIMETICO",
+                                    "terminal": false,
+                                    "tipo": "real",
+                                    "filhos": [
+                                      {
+                                        "simbolo": "1.0",
+                                        "terminal": true,
+                                        "tipo": "real",
+                                        "filhos": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "simbolo": "CORPO'",
+                                "terminal": false,
+                                "tipo": "real",
+                                "filhos": [
+                                  {
+                                    "simbolo": "E",
+                                    "terminal": false,
+                                    "tipo": "real",
+                                    "filhos": [
+                                      {
+                                        "simbolo": "OP",
+                                        "terminal": false,
+                                        "tipo": "",
+                                        "filhos": [
+                                          {
+                                            "simbolo": ">",
+                                            "terminal": true,
+                                            "tipo": "",
+                                            "filhos": []
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "simbolo": "CORPO'",
+                                    "terminal": false,
+                                    "tipo": "",
+                                    "filhos": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "simbolo": ")",
+                        "terminal": true,
+                        "tipo": "",
+                        "filhos": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "simbolo": "CORPO'",
+            "terminal": false,
+            "tipo": "real",
+            "filhos": [
+              {
+                "simbolo": "E",
+                "terminal": false,
+                "tipo": "real",
+                "filhos": [
+                  {
+                    "simbolo": "E_ARITIMETICO",
+                    "terminal": false,
+                    "tipo": "real",
+                    "filhos": [
+                      {
+                        "simbolo": "P",
+                        "terminal": false,
+                        "tipo": "real",
+                        "filhos": [
+                          {
+                            "simbolo": "(",
+                            "terminal": true,
+                            "tipo": "",
+                            "filhos": []
+                          },
+                          {
+                            "simbolo": "CORPO",
+                            "terminal": false,
+                            "tipo": "real",
+                            "filhos": [
+                              {
+                                "simbolo": "E",
+                                "terminal": false,
+                                "tipo": "real",
+                                "filhos": [
+                                  {
+                                    "simbolo": "E_ESPECIAL",
+                                    "terminal": false,
+                                    "tipo": "real",
+                                    "filhos": [
+                                      {
+                                        "simbolo": "B",
+                                        "terminal": true,
+                                        "tipo": "real",
+                                        "filhos": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "simbolo": "CORPO'",
+                                "terminal": false,
+                                "tipo": "real",
+                                "filhos": [
+                                  {
+                                    "simbolo": "E",
+                                    "terminal": false,
+                                    "tipo": "real",
+                                    "filhos": [
+                                      {
+                                        "simbolo": "E_ARITIMETICO",
+                                        "terminal": false,
+                                        "tipo": "real",
+                                        "filhos": [
+                                          {
+                                            "simbolo": "2.0",
+                                            "terminal": true,
+                                            "tipo": "real",
+                                            "filhos": []
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "simbolo": "CORPO'",
+                                    "terminal": false,
+                                    "tipo": "real",
+                                    "filhos": [
+                                      {
+                                        "simbolo": "E",
+                                        "terminal": false,
+                                        "tipo": "real",
+                                        "filhos": [
+                                          {
+                                            "simbolo": "OP",
+                                            "terminal": false,
+                                            "tipo": "",
+                                            "filhos": [
+                                              {
+                                                "simbolo": "*",
+                                                "terminal": true,
+                                                "tipo": "",
+                                                "filhos": []
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "simbolo": "CORPO'",
+                                        "terminal": false,
+                                        "tipo": "",
+                                        "filhos": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "simbolo": ")",
+                            "terminal": true,
+                            "tipo": "",
+                            "filhos": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "simbolo": "CORPO'",
+                "terminal": false,
+                "tipo": "real",
+                "filhos": [
+                  {
+                    "simbolo": "E",
+                    "terminal": false,
+                    "tipo": "real",
+                    "filhos": [
+                      {
+                        "simbolo": "E_ARITIMETICO",
+                        "terminal": false,
+                        "tipo": "real",
+                        "filhos": [
+                          {
+                            "simbolo": "P",
+                            "terminal": false,
+                            "tipo": "real",
+                            "filhos": [
+                              {
+                                "simbolo": "(",
+                                "terminal": true,
+                                "tipo": "",
+                                "filhos": []
+                              },
+                              {
+                                "simbolo": "CORPO",
+                                "terminal": false,
+                                "tipo": "real",
+                                "filhos": [
+                                  {
+                                    "simbolo": "E",
+                                    "terminal": false,
+                                    "tipo": "real",
+                                    "filhos": [
+                                      {
+                                        "simbolo": "E_ESPECIAL",
+                                        "terminal": false,
+                                        "tipo": "real",
+                                        "filhos": [
+                                          {
+                                            "simbolo": "B",
+                                            "terminal": true,
+                                            "tipo": "real",
+                                            "filhos": []
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "simbolo": "CORPO'",
+                                    "terminal": false,
+                                    "tipo": "real",
+                                    "filhos": [
+                                      {
+                                        "simbolo": "E",
+                                        "terminal": false,
+                                        "tipo": "real",
+                                        "filhos": [
+                                          {
+                                            "simbolo": "E_ARITIMETICO",
+                                            "terminal": false,
+                                            "tipo": "real",
+                                            "filhos": [
+                                              {
+                                                "simbolo": "0.5",
+                                                "terminal": true,
+                                                "tipo": "real",
+                                                "filhos": []
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "simbolo": "CORPO'",
+                                        "terminal": false,
+                                        "tipo": "real",
+                                        "filhos": [
+                                          {
+                                            "simbolo": "E",
+                                            "terminal": false,
+                                            "tipo": "real",
+                                            "filhos": [
+                                              {
+                                                "simbolo": "OP",
+                                                "terminal": false,
+                                                "tipo": "",
+                                                "filhos": [
+                                                  {
+                                                    "simbolo": "|",
+                                                    "terminal": true,
+                                                    "tipo": "",
+                                                    "filhos": []
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "simbolo": "CORPO'",
+                                            "terminal": false,
+                                            "tipo": "",
+                                            "filhos": []
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "simbolo": ")",
+                                "terminal": true,
+                                "tipo": "",
+                                "filhos": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "simbolo": "CORPO'",
+                    "terminal": false,
+                    "tipo": "real",
+                    "filhos": [
+                      {
+                        "simbolo": "E",
+                        "terminal": false,
+                        "tipo": "real",
+                        "filhos": [
+                          {
+                            "simbolo": "E_ESPECIAL",
+                            "terminal": false,
+                            "tipo": "real",
+                            "filhos": [
+                              {
+                                "simbolo": "IF",
+                                "terminal": true,
+                                "tipo": "",
+                                "filhos": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "simbolo": "CORPO'",
+                        "terminal": false,
+                        "tipo": "",
+                        "filhos": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "simbolo": ")",
+        "terminal": true,
+        "tipo": "",
+        "filhos": []
+      }
+    ]
+  }
+}
